@@ -1,0 +1,5 @@
+framework:
+    profiler:
+        collect: false
+    router:
+        strict_requirements: true
